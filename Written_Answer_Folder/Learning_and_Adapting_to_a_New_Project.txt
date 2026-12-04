@@ -1,0 +1,9 @@
+Describe an experience of joining new team, project or environment where there was significant amount of context, information or complexity to absorb in a relatively short period of time.
+How did you approach learning, building clarity, prioritizing what to focus on and gradually becoming effective?
+
+When I joined a new project in my previous organization, there was a lot to understand in a short period of time. The application was new to me, and apart from understanding the business requirements, I also needed to learn the application flow, existing test cases, team processes, and how different functionalities were connected.
+
+I first try to understand the business purpose, key application flows, requirements, and the testing process instead of trying to learn everything at once. If something is unclear, I discuss it with the team rather than making assumptions. Once I have the overall understanding, I prioritize critical functionalities and high-risk areas first. As I start working on actual tasks, handling defects, and understanding different scenarios, I gradually build more clarity and become more confident and independent in my work.
+
+AI helped me make this learning process faster and more structured. I can use it to simplify complex information, summarize requirements, and brainstorm additional test scenarios such as negative cases, boundary conditions, or possible failure scenarios. However, I don't consider AI output as the final answer. I validate the suggestions against the actual requirements and application behavior before using them. This combination of AI support, team discussions, and hands-on experience helps me learn faster, focus on the right areas, and gradually become more effective.
+ 
